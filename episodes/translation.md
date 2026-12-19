@@ -1,7 +1,7 @@
 ---
 title: "Translation"
 teaching: 30
-exercises: 0
+exercises: 10
 ---
 ::::::::::::::::::::::::::::::::::::::: objectives
 
@@ -138,6 +138,35 @@ document.querySelector('.translation').addEventListener('click', function (event
 ```
 
 When a user clicks on a language link, the script will retrieve the two-character code listed by the `data-lang` custom element. `event.preventDefault()` will prevent the `<a>` tag from carrying out its normal link action and refreshing the page. If it refreshes the page, it will cause us to have to reload the API data, which will make our site a much slower experience for users. Finally, we pass the two-character language code to `translatePage()` function.
+
+::::: challenge
+
+## Add a Third Language
+
+Add Portuguese (`pt`) to your language selector.
+
+1. In `index.html`, add a third link inside the `translation` div.
+2. In `translation.js`, add a `pt` entry to the `translations` object with a translation for each of the three elements.
+3. Reload the page and click the new link. Check that all three pieces of text change.
+
+::::: solution
+
+1. Add `<a href="" data-lang="pt">Português</a>` after the Spanish link.
+2. Add this entry after `es`:
+
+```translation.js
+   pt: {
+       welcomeMsg: 'Explore a coleção',
+       searchBtn: 'Pesquisar',
+       refreshBtn: 'Atualizar',
+   }
+```
+
+No change to `translatePage()` or the event listener is needed. The function reads whatever language code the link provides and looks it up in the `translations` object. If a text does not change, check that the code in `data-lang` matches the key in `translations` exactly.
+
+:::::
+
+:::::
 
 :::keypoints
 ### Episode Summary
