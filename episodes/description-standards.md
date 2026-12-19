@@ -8,7 +8,7 @@ exercises: 3
 
 - Describe your data's intended audience and their needs. 
 - Appraise the strengths of different existing standards.
-- Understand basic descriptive metadata ethics.
+- Explain how descriptive metadata choices reflect the describer's perspective, and locate ethical guidance on description.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -119,5 +119,14 @@ Use tutorials and other existing Google Sheet shortcuts. Filtering within a colu
 ### There is a problematic or outdated term for a group of people in your subject columns. How might you quickly fix a term quickly for the whole column?
 
 Use Find & Replace
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: keypoints
+
+- Start with your audience: their needs decide which access points your metadata needs, such as subject terms in their languages and country coverage.
+- Use an existing metadata standard or controlled vocabulary instead of building your own, and choose one that fits your subject area.
+- Descriptive metadata reflects the describer's perspective. Check how your structure and terms help or hinder access, and use ethical guidance such as the Cataloging Code of Ethics.
+- Cleanup tools and spreadsheet filters help you find typos and replace outdated or problematic terms across a whole column.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::

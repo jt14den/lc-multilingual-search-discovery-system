@@ -6,9 +6,9 @@ exercises: 3
 
 ::::::::::::::::::::::::::::::::::::::: objectives
 
-- Identify and evaluate effective strategies to promote and increase visibility of your project among your diverse and global potential users.
-- Learn how to encourage participation in your project and nurture collaborations that enhance its multilingual functionality, cultural diversity, and global usefulness. 
-- Develop an action plan to promote your project and encourage participation and collaboration.
+- Identify at least three strategies for promoting your project to a diverse, global audience, and explain why each is effective.
+- Outline steps for encouraging participation and collaboration across languages and cultures. 
+- Draft a one-page action plan that lists promotion tactics, target audiences, and collaboration steps.
 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
