@@ -8,7 +8,7 @@ exercises: 3
 
 - Describe your data's intended audience and their needs. 
 - Appraise the strengths of different existing standards.
-- Understand basic descriptive metadata ethics.
+- Explain how descriptive metadata choices reflect the describer's perspective, and locate ethical guidance on description.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
