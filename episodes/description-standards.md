@@ -121,3 +121,12 @@ Use tutorials and other existing Google Sheet shortcuts. Filtering within a colu
 Use Find & Replace
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: keypoints
+
+- Start with your audience: their needs decide which access points your metadata needs, such as subject terms in their languages and country coverage.
+- Use an existing metadata standard or controlled vocabulary instead of building your own, and choose one that fits your subject area.
+- Descriptive metadata reflects the describer's perspective. Check how your structure and terms help or hinder access, and use ethical guidance such as the Cataloging Code of Ethics.
+- Cleanup tools and spreadsheet filters help you find typos and replace outdated or problematic terms across a whole column.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
